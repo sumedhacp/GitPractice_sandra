@@ -1,0 +1,1 @@
+I learned how to use Git to manage versions, create branches, commit changes, and push to GitHub.
